@@ -1,0 +1,4 @@
+This file is a synthetic push-protection test fixture.
+It intentionally contains a fake GitHub token-shaped value.
+
+token=ghp_1234567890abcdefghijklmnopqrstuvwxyzAB
